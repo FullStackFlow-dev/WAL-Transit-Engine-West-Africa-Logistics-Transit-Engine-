@@ -367,4 +367,25 @@ La couche **Gold** est le contrat d'interface avec MIRAH-BI.
 
 ---
 
-*Projet développé dans le cadre de la plateforme MIRAH-BI.*
+## Contact
+
+- **Portfolio :** [merphy-data-architect.vercel.app](https://merphy-data-architect.vercel.app)
+- **GitHub :** [FullStackFlow-dev](https://github.com/FullStackFlow-dev)
+- **Localisation :** Dakar, Sénégal
+- **Disponibilité :** ouvert aux opportunités en ingénierie de données, bases de données et développement Full-Stack
+
+## 👤 Auteur
+
+**Merphy Mademba** - Ingénieur de données & architecte de bases de données · Dakar, Sénégal 🇸🇳
+
+*Data · Architecture · Analytics - Des fondations solides pour mieux décider.*
+
+- 🌐 [Portfolio](https://merphy-data-architect-kqextfs52-fullstackflow-devs-projects.vercel.app/)
+- **LinkedIn :** [Merph-dev](https://www.linkedin.com/in/merph-dev)
+- **GitHub :** [FullStackFlow-dev](https://github.com/FullStackFlow-dev)
+- 📧 **Email :** [merphy.softwareengineer@gmail.com](mailto:merphy.softwareengineer@gmail.com)
+
+---
+
+<sub>© 2026 - Conçu et développé par Merphy - Mademba (@Merph-dev).</sub>
+
